@@ -281,7 +281,7 @@ body {
 ## 🧾 script.js
 
 ```javascript
-console.log("Hello from script.js!");
+alert("Hello from script.js!");
 ```
 
 > 📁 Place `index.html`, `style.css` and `script.js` in the **same folder** as `3.StaticServer.js`.
@@ -303,12 +303,12 @@ node 3.StaticServer.js
 
 | URL | Status | Content-Type |
 |-----|--------|--------------|
-| `/` | `200` | `text/html` – page with an **orange** background and the heading *Hello from index.html used by File Server* |
+| `/` | `200` | `text/html` – page with **Hello from script.js!**  alert message and **orange** background and the heading *Hello from index.html used by File Server* |
 | `/style.css` | `200` | `text/css` |
-| `/script.js` | `200` | `application/javascript` |
+| `/script.js` | `200` | `application/javascript` - |
 | `/missing.html` | `404` | `text/plain` – `404 File Not Found` |
 
-Open the browser console (**F12 → Console**) to see `Hello from script.js!`.
+Open the browser to see `Hello from script.js!` alert meessage popup in index.html as its included inside it.
 
 ## 💡 How it works
 
